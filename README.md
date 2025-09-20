@@ -1,50 +1,83 @@
-# Welcome to your Expo app 👋
+# AgriYantra - React Native App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A smart farming application built with React Native and Expo, featuring AI-powered crop yield prediction, weather monitoring, soil health analysis, and farming recommendations.
 
-## Get started
+## Features
 
-1. Install dependencies
+- 🌾 **AI Crop Yield Prediction** - Get accurate yield predictions using advanced AI
+- 🌤️ **Weather Monitoring** - Real-time weather updates and alerts
+- 🌱 **Soil Health Analysis** - Monitor soil quality, pH levels, and nutrients
+- 💡 **Smart Recommendations** - Personalized farming tips and advice
+- 🌍 **Multi-language Support** - Available in English and Hindi
+- 🌙 **Dark/Light Theme** - Toggle between themes for better user experience
+- 📱 **Offline Mode** - Works offline with data sync when connected
 
+## Installation
+
+1. **Install dependencies:**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Install additional required packages:**
    ```bash
-   npx expo start
+   npx expo install expo-linear-gradient expo-blur
    ```
 
-In the output, you'll find options to open the app in a
+3. **Start the development server:**
+   ```bash
+   npm start
+   ```
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+4. **Run on your device:**
+   - Install the Expo Go app on your phone
+   - Scan the QR code from the terminal
+   - Or run on simulator: `npm run ios` or `npm run android`
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Project Structure
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+my-app/
+├── app/
+│   ├── modal.tsx          # Main AgriYantra app component
+│   └── _layout.tsx        # App layout configuration
+├── components/            # Reusable UI components
+├── constants/            # App constants and themes
+├── hooks/               # Custom React hooks
+└── assets/              # Images and static assets
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Key Components
 
-## Learn more
+- **HomeScreen** - Dashboard with quick actions and insights
+- **PredictScreen** - AI-powered crop yield prediction
+- **RecommendationsScreen** - Smart farming recommendations
+- **WeatherScreen** - Weather and soil health monitoring
 
-To learn more about developing your project with Expo, look at the following resources:
+## Technologies Used
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- React Native
+- Expo
+- TypeScript
+- Linear Gradient (expo-linear-gradient)
+- Blur Effects (expo-blur)
 
-## Join the community
+## Development
 
-Join our community of developers creating universal apps.
+The app is built with modern React Native patterns:
+- Functional components with hooks
+- TypeScript for type safety
+- StyleSheet for styling
+- Responsive design for different screen sizes
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test on both iOS and Android
+5. Submit a pull request
+
+## License
+
+This project is licensed under the MIT License.
